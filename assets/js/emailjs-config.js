@@ -14,8 +14,8 @@
         btn.disabled = true;
 
         // !!! PASTE YOUR KEYS HERE !!!
-        const serviceID = 'service_5w96sza'; 
-        const templateID = 'template_wb3zw6p'; 
+        const serviceID = 'service_46jemzc'; 
+        const templateID = 'template_vu8y6d2'; 
 
         emailjs.sendForm(serviceID, templateID, this)
             .then(() => {
@@ -37,4 +37,5 @@
                 btn.disabled = false;
                 alert("Error: " + JSON.stringify(err));
             });
+
     });
