@@ -14,7 +14,7 @@
         btn.disabled = true;
 
         // !!! PASTE YOUR KEYS HERE !!!
-        const serviceID = 'service_46jemzc'; 
+        const serviceID = 'service_bay7bng'; 
         const templateID = 'template_vu8y6d2'; 
 
         emailjs.sendForm(serviceID, templateID, this)
@@ -39,3 +39,4 @@
             });
 
     });
+
