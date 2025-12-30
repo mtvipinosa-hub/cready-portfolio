@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="light"> <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Cready Digital Solutions</title>
+  
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* Loading Spinner for Button */
+    .spinner {
+        display: none; width: 20px; height: 20px;
+        border: 3px solid rgba(255,255,255,0.3);
+        border-radius: 50%; border-top-color: #fff;
+        animation: spin 1s ease-in-out infinite; margin-left: 10px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+
+<body class="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-200 transition-colors duration-300 min-h-screen">
+  
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <nav class="sticky top-0 z-50 bg-white/90 dark:bg-neutral-950/90 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-2">
+        <img 
+          id="navbar-logo" 
+          src="assets/images/logo-light.png" 
+          alt="Cready Logo" 
+          class="h-10 w-auto transition-opacity duration-300"
+        >
+      </a>
+
+      <div class="flex items-center gap-4">
+        
+        <div class="hidden md:flex gap-8 items-center">
+            <a href="index.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Home</a>
+            <a href="about.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">About</a>
+            <a href="services.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Services</a>
+            <a href="team.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Team</a>
+            <a href="contact.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Contact</a>
+        </div>
+
+        <button id="theme-toggle" class="p-2 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 hover:text-accent dark:hover:text-blue-400 transition-colors focus:outline-none ring-1 ring-neutral-200 dark:ring-neutral-700">
+            <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            <svg id="moon-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-neutral-600 dark:text-neutral-300 hover:text-accent dark:hover:text-blue-400 focus:outline-none">
+            <svg id="icon-menu" class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            <svg id="icon-close" class="w-6 h-6 hidden transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white/95 dark:bg-neutral-950/95 backdrop-blur-xl border-t border-neutral-200 dark:border-neutral-800 overflow-hidden">
+        <div class="px-6 py-8 flex flex-col gap-6 text-center">
+            <a href="index.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Home</a>
+            <a href="about.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">About</a>
+            <a href="services.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Services</a>
+            <a href="team.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Team</a>
+            <a href="contact.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Contact</a>
+        </div>
+    </div>
+  </nav>
+  <div id="page-content" class="page-content">
+  <section class="px-6 py-20 min-h-[80vh] flex items-center">
+    <div class="max-w-2xl mx-auto w-full text-center">
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 animate-item">Let's Build Together</h1>
+      <p class="text-xl text-neutral-600 dark:text-neutral-400 mb-12 animate-item">Ready to stabilize your business? Tell us about your project.</p>
+      
+      <form id="contact-form" class="space-y-8 text-left">
+        <div class="animate-item">
+          <input 
+            type="text" 
+            name="from_name" 
+            id="from_name" 
+            placeholder="Your Name / Company Name" 
+            class="w-full py-4 text-lg bg-transparent border-b border-neutral-300 dark:border-neutral-700 focus:border-accent dark:focus:border-blue-400 outline-none placeholder-neutral-400 transition-colors"
+            required
+          >
+        </div>
+        
+        <div class="animate-item">
+          <input 
+            type="email" 
+            name="from_email" 
+            id="from_email" 
+            placeholder="Email Address" 
+            class="w-full py-4 text-lg bg-transparent border-b border-neutral-300 dark:border-neutral-700 focus:border-accent dark:focus:border-blue-400 outline-none placeholder-neutral-400 transition-colors" 
+            required
+          >
+        </div>
+        
+        <div class="animate-item">
+          <select 
+            name="service_type" 
+            id="service_type" 
+            class="w-full py-4 text-lg bg-transparent border-b border-neutral-300 dark:border-neutral-700 focus:border-accent dark:focus:border-blue-400 outline-none transition-colors [&>option]:text-neutral-900"
+          >
+            <option value="" disabled selected class="text-neutral-400">What service do you need?</option>
+            <option value="Custom Web System">Custom Web System</option>
+            <option value="Mobile Application">Mobile Application</option>
+            <option value="System Maintenance">System Maintenance</option>
+            <option value="Technical Consulting">Technical Consulting</option>
+          </select>
+        </div>
+        
+        <div class="animate-item">
+          <textarea 
+            name="message" 
+            id="message" 
+            placeholder="Tell us about your project goals..." 
+            rows="4" 
+            class="w-full py-4 text-lg bg-transparent border-b border-neutral-300 dark:border-neutral-700 focus:border-accent dark:focus:border-blue-400 outline-none placeholder-neutral-400 resize-none transition-colors" 
+            required
+          ></textarea>
+        </div>
+        
+        <div class="animate-item pt-4">
+          <button 
+            type="submit" 
+            id="submit-btn" 
+            class="w-full md:w-auto bg-accent hover:bg-accent-dark dark:bg-blue-600 dark:hover:bg-blue-700 text-white font-semibold px-12 py-4 rounded-full transition-all hover:scale-105 flex items-center justify-center mx-auto md:mx-0 shadow-lg shadow-blue-500/30"
+          >
+            <span>Send Message</span>
+            <div class="spinner" id="loading-spinner"></div>
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-20 grid md:grid-cols-3 gap-8 text-center animate-item">
+        <div>
+          <p class="text-neutral-500 dark:text-neutral-500 text-sm mb-1">Email</p>
+          <a href="mailto:cready.software@gmail.com" class="text-accent dark:text-blue-400 hover:underline">cready.software@gmail.com</a>
+        </div>
+        <div>
+          <p class="text-neutral-500 dark:text-neutral-500 text-sm mb-1">Phone</p>
+          <a href="tel:+639303648542" class="text-accent dark:text-blue-400 hover:underline">+63 930 364 8542</a>
+        </div>
+        <div>
+          <p class="text-neutral-500 dark:text-neutral-500 text-sm mb-1">Location</p>
+          <p class="text-neutral-800 dark:text-neutral-200">Dasmariñas City, Cavite</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+  <footer class="bg-neutral-50 dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 px-6 py-8 mt-20 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-neutral-500 text-sm">© 2025 Cready Digital Solutions. All rights reserved.</p>
+      <div class="flex gap-6 text-neutral-500 text-sm">
+        <a href="#" class="hover:text-accent transition-colors">Privacy</a>
+        <a href="#" class="hover:text-accent transition-colors">Terms</a>
+        <span class="text-neutral-300 dark:text-neutral-700">|</span>
+        <span class="hover:text-accent transition-colors">cready.software@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/emailjs-config.js"></script>
+</body>
+</html>

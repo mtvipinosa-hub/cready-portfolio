@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" class="light"> 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team | Cready Digital Solutions</title>
+  
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-200 transition-colors duration-300 min-h-screen">
+  
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <nav class="sticky top-0 z-50 bg-white/90 dark:bg-neutral-950/90 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-2">
+        <img id="navbar-logo" src="assets/images/logo-light.png" alt="Cready Logo" class="h-10 w-auto transition-opacity duration-300">
+      </a>
+
+      <div class="flex items-center gap-4">
+        
+        <div class="hidden md:flex gap-8 items-center">
+            <a href="index.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Home</a>
+            <a href="about.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">About</a>
+            <a href="services.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Services</a>
+            <a href="team.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Team</a>
+            <a href="contact.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Contact</a>
+        </div>
+
+        <button id="theme-toggle" class="p-2 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 hover:text-accent dark:hover:text-blue-400 transition-colors focus:outline-none ring-1 ring-neutral-200 dark:ring-neutral-700">
+            <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            <svg id="moon-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-neutral-600 dark:text-neutral-300 hover:text-accent dark:hover:text-blue-400 focus:outline-none">
+            <svg id="icon-menu" class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            <svg id="icon-close" class="w-6 h-6 hidden transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white/95 dark:bg-neutral-950/95 backdrop-blur-xl border-t border-neutral-200 dark:border-neutral-800 overflow-hidden">
+        <div class="px-6 py-8 flex flex-col gap-6 text-center">
+            <a href="index.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Home</a>
+            <a href="about.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">About</a>
+            <a href="services.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Services</a>
+            <a href="team.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Team</a>
+            <a href="contact.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Contact</a>
+        </div>
+    </div>
+  </nav>
+
+  <div id="page-content" class="page-content">
+  <section class="px-6 py-20">
+    <div class="max-w-7xl mx-auto">
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 animate-item">The Engineers</h1>
+      <p class="text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl animate-item">
+        We are a tight-knit collective of full-stack developers and system architects dedicated to building the backbone of your business.
+      </p>
+      <div class="w-24 h-1 bg-accent mt-8 animate-item"></div>
+    </div>
+  </section>
+
+  <section class="px-6 py-10 bg-neutral-50 dark:bg-neutral-900 transition-colors duration-300 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold mb-6 text-center text-neutral-900 dark:text-white animate-item">Organization Structure</h2>
+        
+        <div class="md:hidden text-center text-neutral-400 text-sm mb-4 animate-pulse">
+            ← Swipe to view chart →
+        </div>
+
+        <div class="tree-container animate-item">
+            <div class="tree">
+                <ul>
+                    <li>
+                        <div class="tree-node bg-white dark:bg-neutral-950 border-neutral-300 dark:border-neutral-700 shadow-lg p-4 md:p-6 min-w-[160px] md:min-w-[200px] rounded-xl border">
+                            <div class="w-16 h-16 md:w-20 md:h-20 mx-auto rounded-xl overflow-hidden border-2 border-accent mb-3">
+                                <img src="assets/images/Fundavila.png" onerror="this.src='https://via.placeholder.com/150'" alt="John Paul Fundavila" class="w-full h-full object-cover">
+                            </div>
+                            <h3 class="font-bold text-base md:text-lg text-neutral-900 dark:text-white">John Paul Fundavila</h3>
+                            <p class="text-[10px] md:text-xs text-accent font-bold uppercase tracking-wider">Chief Executive Officer</p>
+                        </div>
+
+                        <ul>
+                            
+                            <li>
+                                <div class="tree-node bg-white dark:bg-neutral-950 border-neutral-300 dark:border-neutral-700 hover:border-accent dark:hover:border-blue-400 min-w-[140px] md:min-w-[180px] p-3 rounded-lg border transition-colors">
+                                    <div class="w-12 h-12 md:w-16 md:h-16 mx-auto rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-700 mb-2">
+                                        <img src="assets/images/Isuga.jpg" onerror="this.src='https://via.placeholder.com/150'" alt="Dan Irylle Isuga" class="w-full h-full object-cover">
+                                    </div>
+                                    <h3 class="font-bold text-neutral-900 dark:text-white text-xs md:text-sm">Dan Irylle Isuga</h3>
+                                    <p class="text-[9px] md:text-[10px] text-neutral-500 dark:text-neutral-400 uppercase tracking-wide">Chief Technology Officer</p>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="tree-node bg-neutral-100 dark:bg-neutral-900 border-neutral-200 dark:border-neutral-800 hover:border-accent dark:hover:border-blue-400 p-2 md:p-3 rounded-lg border min-w-[120px]">
+                                            <div class="w-10 h-10 md:w-12 md:h-12 mx-auto rounded-full overflow-hidden mb-2">
+                                                <img src="assets/images/Consigo.jpg" onerror="this.src='https://via.placeholder.com/150'" alt="Mark Janald Consigo" class="w-full h-full object-cover">
+                                            </div>
+                                            <p class="text-xs md:text-sm font-semibold text-neutral-900 dark:text-white leading-tight">Mark Janald Consigo</p>
+                                            <p class="text-[9px] md:text-[10px] text-neutral-500">Technology Associate</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <div class="tree-node bg-white dark:bg-neutral-950 border-neutral-300 dark:border-neutral-700 hover:border-accent dark:hover:border-blue-400 min-w-[140px] md:min-w-[180px] p-3 rounded-lg border transition-colors">
+                                    <div class="w-12 h-12 md:w-16 md:h-16 mx-auto rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-700 mb-2">
+                                        <img src="assets/images/mads.png" onerror="this.src='https://via.placeholder.com/150'" alt="Maderick Vipinosa" class="w-full h-full object-cover">
+                                    </div>
+                                    <h3 class="font-bold text-neutral-900 dark:text-white text-xs md:text-sm">Maderick Vipinosa</h3>
+                                    <p class="text-[9px] md:text-[10px] text-neutral-500 dark:text-neutral-400 uppercase tracking-wide">Chief Operating Officer</p>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="tree-node bg-neutral-100 dark:bg-neutral-900 border-neutral-200 dark:border-neutral-800 hover:border-accent dark:hover:border-blue-400 p-2 md:p-3 rounded-lg border min-w-[120px]">
+                                            <div class="w-10 h-10 md:w-12 md:h-12 mx-auto rounded-full overflow-hidden mb-2">
+                                                <img src="assets/images/Ripas.jpg" onerror="this.src='https://via.placeholder.com/150'" alt="Harper Russo" class="w-full h-full object-cover">
+                                            </div>
+                                            <p class="text-xs md:text-sm font-semibold text-neutral-900 dark:text-white leading-tight">Harper Russo</p>
+                                            <p class="text-[9px] md:text-[10px] text-neutral-500">Operations Associate</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <div class="tree-node bg-white dark:bg-neutral-950 border-neutral-300 dark:border-neutral-700 hover:border-accent dark:hover:border-blue-400 min-w-[140px] md:min-w-[180px] p-3 rounded-lg border transition-colors">
+                                    <div class="w-12 h-12 md:w-16 md:h-16 mx-auto rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-700 mb-2">
+                                        <img src="assets/images/Conchas.png" onerror="this.src='https://via.placeholder.com/150'" alt="Emefil Bea Conchas" class="w-full h-full object-cover">
+                                    </div>
+                                    <h3 class="font-bold text-neutral-900 dark:text-white text-xs md:text-sm">Emefil Bea Conchas</h3>
+                                    <p class="text-[9px] md:text-[10px] text-neutral-500 dark:text-neutral-400 uppercase tracking-wide">Chief Revenue Officer</p>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="tree-node bg-neutral-100 dark:bg-neutral-900 border-neutral-200 dark:border-neutral-800 hover:border-accent dark:hover:border-blue-400 p-2 md:p-3 rounded-lg border min-w-[120px]">
+                                            <div class="w-10 h-10 md:w-12 md:h-12 mx-auto rounded-full overflow-hidden mb-2">
+                                                <img src="assets/images/Maneje.png" onerror="this.src='https://via.placeholder.com/150'" alt="John Paul Maneje" class="w-full h-full object-cover">
+                                            </div>
+                                            <p class="text-xs md:text-sm font-semibold text-neutral-900 dark:text-white leading-tight">John Paul Maneje</p>
+                                            <p class="text-[9px] md:text-[10px] text-neutral-500">Growth Associate</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-16">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-2xl font-bold mb-8 text-neutral-900 dark:text-white animate-item">The Executive Team</h2>
+        <div class="grid md:grid-cols-4 gap-6">
+            
+            <div class="team-member animate-item cursor-pointer group">
+                <div class="aspect-[3/4] rounded-xl overflow-hidden mb-4 team-card-bg border relative">
+                    <img src="assets/images/Fundavila.png" onerror="this.src='https://via.placeholder.com/400x500'" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                         <h3 class="text-white font-bold">John Paul Fundavila</h3>
+                         <p class="text-accent text-xs">CEO</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-member animate-item cursor-pointer group">
+                <div class="aspect-[3/4] rounded-xl overflow-hidden mb-4 team-card-bg border relative">
+                    <img src="assets/images/Isuga.jpg" onerror="this.src='https://via.placeholder.com/400x500'" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                         <h3 class="text-white font-bold">Dan Irylle Isuga</h3>
+                         <p class="text-accent text-xs">CTO</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="team-member animate-item cursor-pointer group">
+                <div class="aspect-[3/4] rounded-xl overflow-hidden mb-4 team-card-bg border relative">
+                    <img src="assets/images/mads.png" onerror="this.src='https://via.placeholder.com/400x500'" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                         <h3 class="text-white font-bold">Maderick Vipinosa</h3>
+                         <p class="text-accent text-xs">COO</p>
+                    </div>
+                </div>
+            </div>
+
+             <div class="team-member animate-item cursor-pointer group">
+                <div class="aspect-[3/4] rounded-xl overflow-hidden mb-4 team-card-bg border relative">
+                    <img src="assets/images/Conchas.png" onerror="this.src='https://via.placeholder.com/400x500'" class="w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
+                         <h3 class="text-white font-bold">Emefil Bea Conchas</h3>
+                         <p class="text-accent text-xs">CRO</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-20 bg-neutral-50 dark:bg-neutral-900 transition-colors duration-300">
+    <div class="max-w-3xl mx-auto text-center animate-item">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Work With Us</h2>
+      <p class="text-neutral-600 dark:text-neutral-400 text-lg mb-8">We are selective with our projects to ensure quality. If you are looking for a dedicated technical team, let's talk.</p>
+      <a href="contact.html" class="inline-block border border-accent text-accent dark:text-blue-400 dark:border-blue-400 hover:bg-accent dark:hover:bg-blue-400 hover:text-white dark:hover:text-white font-semibold px-10 py-4 rounded-full transition-all">
+        Contact Our Lead
+      </a>
+    </div>
+  </section>
+  </div>
+  <footer class="bg-neutral-50 dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 px-6 py-8 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-neutral-500 text-sm">© 2025 Cready Digital Solutions. All rights reserved.</p>
+      <div class="flex gap-6 text-neutral-500 text-sm">
+        <a href="#" class="hover:text-accent transition-colors">Privacy</a>
+        <a href="#" class="hover:text-accent transition-colors">Terms</a>
+        <span class="text-neutral-300 dark:text-neutral-700">|</span>
+        <span class="hover:text-accent transition-colors">cready.software@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+/* Smooth Transitions for Dark Mode */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure smooth transition between pages with fade effect */
+body {
+  animation: fadeInBody 0.6s ease-out;
+  /* Prevent layout shift when scrolling */
+  overflow-y: scroll;
+}
+
+@keyframes fadeInBody {
+  from {
+    opacity: 0.95;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Make sure nav stays fixed and doesn't blink */
+nav {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Added smooth opacity transition for page content */
+#page-content {
+  transition: opacity 0.4s ease;
+  opacity: 1;
+}
+
+body,
+footer,
+.service-card,
+.team-card,
+.workflow-step {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Page Overlay */
+.page-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  z-index: 9999;
+  pointer-events: none;
+  transition: background-color 0.3s ease;
+}
+.dark .page-overlay {
+  background: #0a0a0a;
+}
+
+/* Service & Team Card Styles */
+.service-card,
+.team-card-bg {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+.dark .service-card,
+.dark .team-card-bg {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.service-card:hover {
+  border-color: #1400ff;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px -10px rgba(20, 0, 255, 0.2);
+}
+
+/* Specific Hover Backgrounds */
+html.light .service-card:hover {
+  background: #ffffff;
+}
+html.dark .service-card:hover {
+  background: rgba(20, 0, 255, 0.05);
+}
+
+/* Team Image Filter */
+.team-member img {
+  filter: grayscale(100%);
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+.team-member:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+/* Workflow Animations */
+.workflow-line {
+  background: linear-gradient(90deg, #e5e5e5, #1400ff, #e5e5e5);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+.dark .workflow-line {
+  background: linear-gradient(90deg, #404040, #1400ff, #404040);
+}
+@keyframes shimmer {
+  0%,
+  100% {
+    background-position: 200% 0;
+  }
+  50% {
+    background-position: 0% 0;
+  }
+}
+
+.workflow-step:hover .step-icon {
+  border-color: #1400ff;
+  color: #1400ff;
+}
+
+/* --- ORG CHART TREE (Responsive) --- */
+.tree-container {
+  width: 100%;
+  overflow-x: auto;
+  /* Smooth scrolling for mobile */
+  -webkit-overflow-scrolling: touch;
+  /* Center the tree if it fits, align left if it overflows */
+  display: grid;
+  place-items: start center;
+  padding-bottom: 50px;
+}
+
+.tree {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.tree ul {
+  padding-top: 20px;
+  position: relative;
+  transition: all 0.5s;
+  display: flex;
+  justify-content: center;
+}
+
+.tree li {
+  float: left;
+  text-align: center;
+  list-style-type: none;
+  position: relative;
+  padding: 20px 5px 0 5px;
+  transition: all 0.5s;
+}
+
+/* CONNECTING LINES */
+.tree li::before,
+.tree li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 50%;
+  border-top: 2px solid #e5e5e5;
+  width: 50%;
+  height: 20px;
+  z-index: 0;
+}
+.tree li::after {
+  right: auto;
+  left: 50%;
+  border-left: 2px solid #e5e5e5;
+}
+.tree li:only-child::after,
+.tree li:only-child::before {
+  display: none;
+}
+.tree li:only-child {
+  padding-top: 0;
+}
+.tree li:first-child::before,
+.tree li:last-child::after {
+  border: 0 none;
+}
+.tree li:last-child::before {
+  border-right: 2px solid #e5e5e5;
+  border-radius: 0 5px 0 0;
+}
+.tree li:first-child::after {
+  border-radius: 5px 0 0 0;
+}
+.tree ul ul::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-left: 2px solid #e5e5e5;
+  width: 0;
+  height: 20px;
+}
+
+/* DARK MODE LINES */
+html.dark .tree li::before,
+html.dark .tree li::after,
+html.dark .tree li:last-child::before,
+html.dark .tree ul ul::before {
+  border-color: #404040;
+}
+
+/* MOBILE SCALING */
+/* On small screens, make connectors smaller */
+@media (max-width: 768px) {
+  .tree li {
+    padding: 10px 2px 0 2px;
+  }
+  .tree ul {
+    padding-top: 10px;
+  }
+  .tree li::before,
+  .tree li::after {
+    height: 10px;
+  }
+  .tree ul ul::before {
+    height: 10px;
+  }
+}

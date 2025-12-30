@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Cready Digital Solutions</title>
+  
+  <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-200 transition-colors duration-300 min-h-screen pt-[70px]">
+  
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <!-- Changed from sticky to fixed positioning for persistent navbar -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-neutral-950/90 backdrop-blur-md border-b border-neutral-200 dark:border-neutral-800 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-2">
+        <img 
+          id="navbar-logo" 
+          src="assets/images/logo-light.png" 
+          alt="Cready Logo" 
+          class="h-10 w-auto transition-opacity duration-300"
+        >
+      </a>
+
+      <div class="flex items-center gap-4">
+        
+        <div class="hidden md:flex gap-8 items-center">
+            <a href="index.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Home</a>
+            <a href="about.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">About</a>
+            <a href="services.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Services</a>
+            <a href="team.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Team</a>
+            <a href="contact.html" class="nav-link text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400 transition-colors">Contact</a>
+        </div>
+
+        <button id="theme-toggle" class="p-2 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-300 hover:text-accent dark:hover:text-blue-400 transition-colors focus:outline-none ring-1 ring-neutral-200 dark:ring-neutral-700">
+            <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            <svg id="moon-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-neutral-600 dark:text-neutral-300 hover:text-accent dark:hover:text-blue-400 focus:outline-none">
+            <svg id="icon-menu" class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            <svg id="icon-close" class="w-6 h-6 hidden transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white/95 dark:bg-neutral-950/95 backdrop-blur-xl border-t border-neutral-200 dark:border-neutral-800 overflow-hidden">
+        <div class="px-6 py-8 flex flex-col gap-6 text-center">
+            <a href="index.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Home</a>
+            <a href="about.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">About</a>
+            <a href="services.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Services</a>
+            <a href="team.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Team</a>
+            <a href="contact.html" class="mobile-link text-xl font-medium text-neutral-600 dark:text-neutral-400 hover:text-accent dark:hover:text-blue-400">Contact</a>
+        </div>
+    </div>
+  </nav>
+
+  <div id="page-content" class="page-content">
+  <section class="px-6 py-20">
+    <div class="max-w-7xl mx-auto">
+      <p class="text-accent dark:text-blue-400 font-bold uppercase tracking-widest mb-4 animate-item">Credibility. Reliability. Ready.</p>
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 animate-item">About Cready</h1>
+      <div class="w-24 h-1 bg-accent dark:bg-blue-600 mt-8 animate-item"></div>
+    </div>
+  </section>
+
+  <section class="px-6 py-16">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 animate-item text-neutral-900 dark:text-white">Who We Are</h2>
+        <p class="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6 animate-item">
+          Cready Software Development Services is a digital solutions company that builds custom software systems and design services to go beyond the needs of small businesses and startups.
+        </p>
+        <p class="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6 animate-item">
+            We focus on building practical, efficient, and scalable digital solutions that help clients streamline operations, improve user experience, and support business growth.
+        </p>
+        <p class="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed animate-item">
+             By offering end-to-end services—from planning and design to development and deployment—we ensure that each solution is functional, user-centered, and ready for real-world use.
+        </p>
+      </div>
+      <div class="animate-item bg-neutral-50 dark:bg-neutral-900 p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800">
+        <h3 class="text-xl font-bold mb-6 text-neutral-900 dark:text-white">Who We Serve</h3>
+        <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-accent dark:text-blue-400 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span class="text-neutral-600 dark:text-neutral-400"><strong>Startup Businesses</strong> looking for scalable foundations.</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-accent dark:text-blue-400 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span class="text-neutral-600 dark:text-neutral-400"><strong>SMEs (1-50 employees)</strong> needing digital transformation.</span>
+            </li>
+            <li class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-accent dark:text-blue-400 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span class="text-neutral-600 dark:text-neutral-400">Growing companies seeking <strong>operational efficiency</strong>.</span>
+            </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-20 bg-neutral-50 dark:bg-neutral-900 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12">
+      
+      <div class="animate-item p-8 bg-white dark:bg-black border border-neutral-200 dark:border-neutral-800 rounded-xl hover:border-accent dark:hover:border-blue-400 transition-all">
+        <div class="w-12 h-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-accent dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h2 class="text-2xl font-bold mb-4 text-neutral-900 dark:text-white">Our Mission</h2>
+        <p class="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed">
+            Creating innovative and efficient digital solutions, empowering businesses, and driving sustainable growth.
+        </p>
+      </div>
+
+      <div class="animate-item p-8 bg-white dark:bg-black border border-neutral-200 dark:border-neutral-800 rounded-xl hover:border-accent dark:hover:border-blue-400 transition-all">
+        <div class="w-12 h-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-accent dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+        </div>
+        <h2 class="text-2xl font-bold mb-4 text-neutral-900 dark:text-white">Our Vision</h2>
+        <p class="text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed">
+            To be a credible digital solutions partner, delivering well-engineered systems and meaningful digital experiences.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="px-6 py-20">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center animate-item">How We Work</h2>
+        
+        <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-neutral-300 before:to-transparent">
+            
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">1</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Inquiry & Consultation</h3>
+                    <p class="text-neutral-500 text-sm">We gather requirements and deeply understand your business pain points.</p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">2</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Proposal & Agreement</h3>
+                    <p class="text-neutral-500 text-sm">We define scope, timeline, cost, and deliverables clearly.</p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">3</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Design & Approval</h3>
+                    <p class="text-neutral-500 text-sm">Creating initial UI/UX designs, wireframes, and mockups for your review.</p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">4</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Development Phase</h3>
+                    <p class="text-neutral-500 text-sm">Coding and building the system logic, database, and interface.</p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">5</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Testing & Revisions</h3>
+                    <p class="text-neutral-500 text-sm">Bug fixes, quality assurance (QA), and incorporating client feedback.</p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">6</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Deployment & Handover</h3>
+                    <p class="text-neutral-500 text-sm">Launching the system to the live environment and turnover.</p>
+                </div>
+            </div>
+
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group animate-item">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-neutral-100 dark:bg-neutral-800 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-accent dark:text-blue-400 font-bold">7</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg mb-2 text-neutral-900 dark:text-white">Documentation & Training</h3>
+                    <p class="text-neutral-500 text-sm">Providing manuals and training your staff to ensure long-term success.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-20 bg-neutral-50 dark:bg-neutral-900 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center animate-item">Our Tech Stack</h2>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 animate-item">
+            <div class="p-6 bg-white dark:bg-neutral-950 rounded-xl text-center border border-transparent hover:border-accent dark:hover:border-blue-400 transition-colors">
+                <h3 class="text-sm font-bold text-neutral-400 uppercase mb-2">Backend</h3>
+                <p class="text-lg font-bold text-neutral-900 dark:text-white">PHP / Laravel</p>
+                <p class="text-neutral-500 text-sm">MySQL</p>
+            </div>
+             <div class="p-6 bg-white dark:bg-neutral-950 rounded-xl text-center border border-transparent hover:border-accent dark:hover:border-blue-400 transition-colors">
+                <h3 class="text-sm font-bold text-neutral-400 uppercase mb-2">Frontend</h3>
+                <p class="text-lg font-bold text-neutral-900 dark:text-white">React JS</p>
+                <p class="text-neutral-500 text-sm">Tailwind / Bootstrap</p>
+            </div>
+             <div class="p-6 bg-white dark:bg-neutral-950 rounded-xl text-center border border-transparent hover:border-accent dark:hover:border-blue-400 transition-colors">
+                <h3 class="text-sm font-bold text-neutral-400 uppercase mb-2">Design</h3>
+                <p class="text-lg font-bold text-neutral-900 dark:text-white">Figma</p>
+                <p class="text-neutral-500 text-sm">UI / UX Prototyping</p>
+            </div>
+             <div class="p-6 bg-white dark:bg-neutral-950 rounded-xl text-center border border-transparent hover:border-accent dark:hover:border-blue-400 transition-colors">
+                <h3 class="text-sm font-bold text-neutral-400 uppercase mb-2">Workflow</h3>
+                <p class="text-lg font-bold text-neutral-900 dark:text-white">Github</p>
+                <p class="text-neutral-500 text-sm">Trello / G-Suite</p>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-20">
+    <div class="max-w-3xl mx-auto text-center animate-item">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to work with us?</h2>
+      <p class="text-neutral-600 dark:text-neutral-400 text-lg mb-8">We deliver custom digital solutions tailored to your business needs.</p>
+      <a href="contact.html" class="inline-block bg-accent hover:bg-accent-dark dark:bg-blue-600 dark:hover:bg-blue-700 text-white font-semibold px-10 py-4 rounded-full transition-all hover:scale-105 shadow-lg shadow-blue-500/30">
+        Start Your Project
+      </a>
+    </div>
+  </section>
+  </div>
+  <footer class="bg-neutral-50 dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 px-6 py-8 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-neutral-500 text-sm">© 2025 Cready Digital Solutions. All rights reserved.</p>
+      <div class="flex gap-6 text-neutral-500 text-sm">
+        <a href="#" class="hover:text-accent transition-colors">Privacy</a>
+        <a href="#" class="hover:text-accent transition-colors">Terms</a>
+        <span class="text-neutral-300 dark:text-neutral-700">|</span>
+        <span class="hover:text-accent transition-colors">cready.software@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
